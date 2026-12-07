@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PREVENIR® SST S.A.S. | Seguridad Inteligente en Campo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #EBF3FA; color: #001E42; }
+    .bg-navy { background-color: #001E42; }
+    .text-navy { color: #001E42; }
+    .border-navy { border-color: #001E42; }
+    .bg-gold { background-color: #F7B500; }
+    .text-gold { color: #F7B500; }
+    .border-gold { border-color: #F7B500; }
+    .bg-sky-light { background-color: #EBF3FA; }
+    .tab-active { background-color: #F7B500; color: #001E42; font-weight: 800; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- HEADER CORPORATIVO OFICIAL -->
+  <header class="bg-navy text-white border-b-4 border-gold sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <!-- Logo SVG Oficial Casco Amarillo + Chulo Azul Marino -->
+        <div class="bg-white rounded-xl p-1.5 shadow">
+          <svg width="46" height="40" viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 56C22 33 40 16 62 16C84 16 100 33 100 56H22Z" fill="#F7B500"/>
+            <path d="M54 16H70V46H54V16Z" fill="#E09E00"/>
+            <rect x="14" y="54" width="94" height="8" rx="4" fill="#F7B500"/>
+            <path d="M12 64L42 88L108 32L96 24L42 70L22 54L12 64Z" fill="#001E42"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-1">
+            <span class="text-2xl font-black tracking-tight text-white">PREVENIR<sup class="text-xs text-gold">®</sup></span>
+          </div>
+          <p class="text-xs font-semibold text-gold tracking-wide">Seguridad y Salud en el Trabajo SST S.A.S.</p>
+        </div>
+      </div>
+
+      <nav class="flex flex-wrap gap-2 text-sm">
+        <button onclick="showTab('inicio')" id="btn-inicio" class="nav-btn tab-active px-3.5 py-2 rounded-lg transition">Inicio &amp; Modelo HTO</button>
+        <button onclick="showTab('canvas')" id="btn-canvas" class="nav-btn px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">Canvas &amp; Finanzas</button>
+        <button onclick="showTab('ciclo')" id="btn-ciclo" class="nav-btn px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">Ciclo PHVA &amp; Equipo</button>
+        <button onclick="showTab('simulador')" id="btn-simulador" class="nav-btn px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">Simulador IA + Power BI</button>
+        <button onclick="showTab('slides')" id="btn-slides" class="nav-btn px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white transition">Presentación (5 Láminas)</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-8">
+
+    <!-- SECCIÓN 1: INICIO & MODELO HTO -->
+    <section id="tab-inicio" class="tab-section space-y-8">
+      <div class="bg-navy text-white rounded-2xl p-8 border-b-8 border-gold shadow-xl grid md:grid-cols-3 gap-6 items-center">
+        <div class="md:col-span-2 space-y-4">
+          <span class="inline-block bg-gold text-navy text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+            Prevenimos riesgos, construimos bienestar
+          </span>
+          <h1 class="text-3xl md:text-4xl font-black leading-tight">
+            Seguridad operativa real en planta, <span class="text-gold">no solo documentos.</span>
+          </h1>
+          <p class="text-slate-200 text-base leading-relaxed">
+            Integramos consultoría estratégica en SG-SST (Res. 0312/19), supervisión técnica en tareas de alto riesgo y trazabilidad digital en tiempo real con <strong>Inteligencia Artificial y Power BI</strong> para PyMEs industriales, logísticas y de alimentos en la Sabana de Occidente y Bogotá D.C.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button onclick="showTab('simulador')" class="bg-gold text-navy font-extrabold px-5 py-3 rounded-xl shadow hover:brightness-105 transition">
+              Probar Simulador IA + Power BI
+            </button>
+            <button onclick="showTab('slides')" class="bg-white text-navy font-bold px-5 py-3 rounded-xl shadow hover:bg-slate-100 transition">
+              Ver Presentación Ejecutiva
+            </button>
+          </div>
+        </div>
+        <div class="bg-white text-navy rounded-2xl p-5 border-2 border-gold shadow-lg space-y-3">
+          <h3 class="font-extrabold text-sm uppercase tracking-wider text-navy border-b border-slate-200 pb-2">Ficha Académica — Trabajo 2</h3>
+          <ul class="text-xs space-y-2 text-slate-700">
+            <li><strong>Empresa:</strong> PREVENIR® SST S.A.S.</li>
+            <li><strong>Autor:</strong> Fredy Leonardo Rodríguez Chaparro</li>
+            <li><strong>Programa:</strong> Tecnología en Gestión de la SST (5.º Semestre)</li>
+            <li><strong>Asignatura:</strong> Electiva Disciplinaria I</li>
+            <li><strong>Docente:</strong> Yesica Paola Girón Pérez</li>
+            <li><strong>Sede:</strong> Madrid, Cundinamarca — Sabana de Occidente</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- BROCHURE DE SERVICIOS -->
+      <div>
+        <h2 class="text-2xl font-black text-navy mb-4">Portafolio de Servicios — Modelo HTO (Hybrid Technical Operations)</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl border-2 border-gold overflow-hidden shadow">
+            <div class="bg-navy text-white px-5 py-3 font-extrabold text-base">1. Automatización IA + Power BI</div>
+            <div class="p-5 space-y-2 text-sm text-slate-700">
+              <p>• Homologación y validación automática de documentos de contratistas (PILA, alturas, exámenes médicos).</p>
+              <p>• Alertas tempranas antes de vencimientos críticos.</p>
+              <p>• Dashboards gerenciales en Power BI en tiempo real.</p>
+              <p>• Reportes inmediatos para gerencias y jefes de planta.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border-2 border-gold overflow-hidden shadow">
+            <div class="bg-gold text-navy px-5 py-3 font-extrabold text-base">2. Supervisión Alto Riesgo</div>
+            <div class="p-5 space-y-2 text-sm text-slate-700">
+              <p>• Trabajo seguro en alturas (Resolución 4272 de 2021).</p>
+              <p>• Medición de atmósferas (O₂, LEL, H₂S, CO) y permisos en espacios confinados.</p>
+              <p>• Bloqueo y etiquetado de energías peligrosas (LOTO).</p>
+              <p>• Coordinadores SST certificados con equipos calibrados ONAC.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border-2 border-gold overflow-hidden shadow">
+            <div class="bg-navy text-white px-5 py-3 font-extrabold text-base">3. Pilotos HTO y Cultura PHVA</div>
+            <div class="p-5 space-y-2 text-sm text-slate-700">
+              <p>• Proyectos piloto en frentes críticos junto a líderes y operarios.</p>
+              <p>• Entrenamiento práctico en puesto de trabajo y brigadas de emergencia.</p>
+              <p>• Transformación cultural: pasar de "cumplir por papel" a prevención real.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: CANVAS & FINANZAS -->
+    <section id="tab-canvas" class="tab-section hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-2xl font-black text-navy">Business Model Canvas &amp; Estructura Financiera (Anexo A)</h2>
+        <span class="bg-navy text-gold text-xs font-bold px-3 py-1.5 rounded-lg">Modelo HTO Validado</span>
+      </div>
+
+      <div class="grid md:grid-cols-5 gap-4">
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-sm">
+          <div class="bg-navy text-white text-xs font-extrabold px-3 py-1.5 rounded mb-3">SOCIOS CLAVE</div>
+          <ul class="text-xs space-y-2 text-slate-700">
+            <li>• ARLs regionales (Sura, Positiva, AXA Colpatria).</li>
+            <li>• Proveedores de calibración de equipos (ONAC).</li>
+            <li>• Centros de formación en alturas y confinados.</li>
+            <li>• Asesores contables y legales externos.</li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-sm">
+            <div class="bg-navy text-white text-xs font-extrabold px-3 py-1.5 rounded mb-3">ACTIVIDADES CLAVE</div>
+            <ul class="text-xs space-y-2 text-slate-700">
+              <li>• Diseño e implementación SG-SST (Res. 0312/19).</li>
+              <li>• Medición de atmósferas y supervisión en sitio.</li>
+              <li>• Homologación digital de contratistas.</li>
+            </ul>
+          </div>
+          <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-sm">
+            <div class="bg-navy text-white text-xs font-extrabold px-3 py-1.5 rounded mb-3">RECURSOS CLAVE</div>
+            <ul class="text-xs space-y-2 text-slate-700">
+              <li>• Licencia SST Corporativa.</li>
+              <li>• Detectores multigas y sonómetros.</li>
+              <li>• Talento licenciado + Software IA / Power BI.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-md">
+          <div class="bg-gold text-navy text-xs font-extrabold px-3 py-1.5 rounded mb-3">PROPUESTA DE VALOR</div>
+          <p class="font-extrabold text-sm text-navy mb-2">Modelo HTO (Hybrid Technical Operations)</p>
+          <p class="text-xs text-slate-700 mb-3">"Seguridad operativa real en planta, no solo documentos".</p>
+          <ul class="text-xs space-y-2 text-slate-700">
+            <li>✔ Protección efectiva en alturas y confinados.</li>
+            <li>✔ Eliminación del reproceso documental de contratistas.</li>
+            <li>✔ Trazabilidad digital inmediata en Power BI.</li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-sm">
+            <div class="bg-navy text-white text-xs font-extrabold px-3 py-1.5 rounded mb-3">RELACIÓN CON CLIENTES</div>
+            <ul class="text-xs space-y-2 text-slate-700">
+              <li>• Asistencia personalizada en planta.</li>
+              <li>• Comunicación directa con gerencia y WhatsApp Corporativo.</li>
+              <li>• Reportes digitales en tiempo real.</li>
+            </ul>
+          </div>
+          <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-sm">
+            <div class="bg-navy text-white text-xs font-extrabold px-3 py-1.5 rounded mb-3">CANALES</div>
+            <ul class="text-xs space-y-2 text-slate-700">
+              <li>• Visitas técnicas en parques industriales.</li>
+              <li>• LinkedIn B2B y portal web.</li>
+              <li>• Gremios e inmobiliarias industriales.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow-sm">
+          <div class="bg-navy text-white text-xs font-extrabold px-3 py-1.5 rounded mb-3">SEGMENTOS DE CLIENTES</div>
+          <ul class="text-xs space-y-2 text-slate-700">
+            <li>• PyMEs industriales (11–200 trabajadores) en Madrid, Funza, Mosquera, Facatativá y Bogotá D.C.</li>
+            <li>• Sectores: Alimentos, Manufactura y Logística.</li>
+            <li>• Empresas con riesgo ARL III, IV y V y alta subcontratación.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- COSTOS E INGRESOS -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl border-2 border-gold p-6 shadow">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-black text-navy text-lg">Estructura de Costos Mensuales</h3>
+            <span class="bg-gold text-navy font-black text-sm px-3 py-1 rounded-lg">$11.583.000 COP/mes</span>
+          </div>
+          <ul class="text-sm space-y-1.5 text-slate-700">
+            <li>• Nómina base técnica: <strong>$7.200.000 / mes</strong></li>
+            <li>• Arriendo y servicios sede Madrid: <strong>$1.300.000 / mes</strong></li>
+            <li>• Póliza RC y calibración de equipos: <strong>$883.000 / mes</strong></li>
+            <li>• Outsourcing contable/legal: <strong>$800.000 / mes</strong></li>
+            <li>• Transporte y gastos comerciales: <strong>$800.000 / mes</strong></li>
+            <li>• Software / Cloud / IA: <strong>$600.000 / mes</strong></li>
+            <li>• Costos variables operativos: <strong>22% de la facturación</strong></li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl border-2 border-gold p-6 shadow">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-black text-navy text-lg">Fuentes de Ingresos</h3>
+            <span class="bg-navy text-gold font-bold text-xs px-3 py-1 rounded-lg">Modelo Recurrente B2B</span>
+          </div>
+          <ul class="text-sm space-y-2.5 text-slate-700">
+            <li>• <strong>Contratos mensuales recurrentes SG-SST:</strong> $1.800.000 – $2.900.000 COP / mes.</li>
+            <li>• <strong>Tarifas por jornada de supervisión de alto riesgo:</strong> $550.000 COP / jornada.</li>
+            <li>• <strong>Paquetes mensuales de homologación digital de contratistas:</strong> $750.000 COP / mes.</li>
+            <li>• <strong>Talleres prácticos y entrenamiento de brigadas:</strong> Facturación por proyecto.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: CICLO PHVA & EQUIPO -->
+    <section id="tab-ciclo" class="tab-section hidden space-y-6">
+      <h2 class="text-2xl font-black text-navy">Ciclo de Gestión HTO (PHVA) y Estructura Organizacional</h2>
+      <div class="grid md:grid-cols-5 gap-4">
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow">
+          <span class="inline-block bg-gold text-navy font-black px-2.5 py-0.5 rounded text-xs mb-2">PASO 1 • PLANEAR</span>
+          <h4 class="font-extrabold text-navy text-sm mb-1">Diagnóstico en Planta</h4>
+          <p class="text-xs text-slate-700">Inspección física inicial y revisión de matriz de riesgos operativos.</p>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow">
+          <span class="inline-block bg-navy text-gold font-black px-2.5 py-0.5 rounded text-xs mb-2">PASO 2 • PLANEAR</span>
+          <h4 class="font-extrabold text-navy text-sm mb-1">Configuración Digital</h4>
+          <p class="text-xs text-slate-700">Elaboración del Plan de Trabajo y parametrización de alertas en plataforma.</p>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow">
+          <span class="inline-block bg-gold text-navy font-black px-2.5 py-0.5 rounded text-xs mb-2">PASO 3 • HACER</span>
+          <h4 class="font-extrabold text-navy text-sm mb-1">Supervisión de Campo</h4>
+          <p class="text-xs text-slate-700">Administración SG-SST, medición de atmósferas (O₂, LEL, H₂S, CO) y LOTO.</p>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow">
+          <span class="inline-block bg-navy text-gold font-black px-2.5 py-0.5 rounded text-xs mb-2">PASO 4 • VERIFICAR</span>
+          <h4 class="font-extrabold text-navy text-sm mb-1">Monitoreo Power BI</h4>
+          <p class="text-xs text-slate-700">Reporte de hallazgos e indicadores en tiempo real al Gerente de Planta.</p>
+        </div>
+        <div class="bg-white rounded-xl border-2 border-gold p-4 shadow">
+          <span class="inline-block bg-gold text-navy font-black px-2.5 py-0.5 rounded text-xs mb-2">PASO 5 • ACTUAR</span>
+          <h4 class="font-extrabold text-navy text-sm mb-1">Auditoría y Mejora</h4>
+          <p class="text-xs text-slate-700">Evaluación de cierre y ajuste continuo del ciclo PHVA.</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border-2 border-gold p-6 shadow space-y-4">
+        <h3 class="font-black text-navy text-lg">Estructura Organizacional de PREVENIR® SST S.A.S.</h3>
+        <div class="text-center space-y-3">
+          <div class="inline-block bg-navy text-white px-6 py-2.5 rounded-xl border-2 border-gold font-extrabold text-sm">
+            Asamblea de Accionistas → Gerencia General y Dirección Técnica (Profesional SST con Licencia)
+          </div>
+          <div class="grid md:grid-cols-3 gap-4 text-left pt-2">
+            <div class="bg-sky-light border border-navy/20 rounded-xl p-4">
+              <p class="font-extrabold text-navy text-sm">Área Operaciones y Supervisión de Campo</p>
+              <p class="text-xs text-slate-700 mt-1">Tecnólogo SST / Coordinador de Alturas &amp; Vigía de Espacios Confinados.</p>
+            </div>
+            <div class="bg-sky-light border border-navy/20 rounded-xl p-4">
+              <p class="font-extrabold text-navy text-sm">Área Consultoría SG-SST y Contratistas</p>
+              <p class="text-xs text-slate-700 mt-1">Consultor Junior SST / Auditor Documental con soporte de IA y Power BI.</p>
+            </div>
+            <div class="bg-sky-light border border-navy/20 rounded-xl p-4">
+              <p class="font-extrabold text-navy text-sm">Área Soporte y Comercial (Outsourcing)</p>
+              <p class="text-xs text-slate-700 mt-1">Asesoría Contable y Asesoría Legal Externa especializada.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: SIMULADOR IA + POWER BI -->
+    <section id="tab-simulador" class="tab-section hidden space-y-6">
+      <h2 class="text-2xl font-black text-navy">Simulador en Vivo: Validación de Contratistas y Tablero Power BI</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border-2 border-gold p-5 shadow space-y-4">
+          <h3 class="font-extrabold text-navy">Parámetros de Operación en Planta</h3>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Contratistas activos en planta: <span id="lbl-cont" class="text-navy font-black">24</span></label>
+            <input type="range" id="inp-cont" min="5" max="80" value="24" oninput="calcSim()" class="w-full accent-amber-500">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Tareas críticas semanales (Alturas / LOTO): <span id="lbl-tar" class="text-navy font-black">12</span></label>
+            <input type="range" id="inp-tar" min="2" max="40" value="12" oninput="calcSim()" class="w-full accent-amber-500">
+          </div>
+          <div class="bg-sky-light p-3 rounded-xl text-xs text-slate-700">
+            <strong>Motor IA Prevenir:</strong> Cruza planilla PILA, certificado de alturas y concepto médico antes de autorizar ingreso a portería.
+          </div>
+        </div>
+
+        <div class="md:col-span-2 bg-navy text-white rounded-2xl border-2 border-gold p-6 shadow-lg space-y-5">
+          <div class="flex items-center justify-between border-b border-white/15 pb-3">
+            <h3 class="font-black text-gold text-lg">Indicadores Gerenciales (Vista Power BI)</h3>
+            <span class="text-xs bg-gold text-navy font-extrabold px-2.5 py-1 rounded">TIEMPO REAL</span>
+          </div>
+          <div class="grid grid-cols-3 gap-4">
+            <div class="bg-white/10 rounded-xl p-4">
+              <p class="text-xs text-slate-300">Horas administrativas ahorradas / mes</p>
+              <p id="kpi-horas" class="text-3xl font-black text-gold mt-1">68 h</p>
+            </div>
+            <div class="bg-white/10 rounded-xl p-4">
+              <p class="text-xs text-slate-300">Cumplimiento documental contratistas</p>
+              <p id="kpi-cump" class="text-3xl font-black text-white mt-1">98.5%</p>
+            </div>
+            <div class="bg-white/10 rounded-xl p-4">
+              <p class="text-xs text-slate-300">Alertas preventivas anticipadas</p>
+              <p id="kpi-alertas" class="text-3xl font-black text-gold mt-1">7</p>
+            </div>
+          </div>
+          <div class="bg-white text-navy rounded-xl p-4 text-xs space-y-1.5">
+            <p class="font-extrabold">Estado de Control Operativo:</p>
+            <p id="sim-msg">Con 24 contratistas y 12 tareas críticas semanales, la automatización con IA libera 68 horas al mes para que el coordinador SST supervise directamente en planta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: PRESENTACIÓN EJECUTIVA (5 DIAPOSITIVAS) -->
+    <section id="tab-slides" class="tab-section hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <h2 class="text-2xl font-black text-navy">Presentación Ejecutiva (5 Láminas Oficiales)</h2>
+        <div class="flex gap-2">
+          <button onclick="prevSlide()" class="bg-navy text-white font-bold px-4 py-2 rounded-lg hover:opacity-90">← Anterior</button>
+          <span id="slide-counter" class="bg-gold text-navy font-black px-4 py-2 rounded-lg">1 / 5</span>
+          <button onclick="nextSlide()" class="bg-navy text-white font-bold px-4 py-2 rounded-lg hover:opacity-90">Siguiente →</button>
+        </div>
+      </div>
+
+      <div id="slide-stage" class="bg-white rounded-2xl border-4 border-navy shadow-xl overflow-hidden min-h-[380px] flex flex-col justify-between">
+        <!-- Contenido dinámico de lámina -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER INSTITUCIONAL -->
+  <footer class="bg-navy text-white border-t-4 border-gold mt-12">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-4 text-xs">
+      <div class="flex flex-wrap gap-6">
+        <span>✔ Cumplimiento Normativo</span>
+        <span>✔ Operación Técnica en Planta</span>
+        <span>✔ Trazabilidad Digital</span>
+        <span>✔ Compromiso con la Vida</span>
+      </div>
+      <div class="bg-gold text-navy font-black px-4 py-2 rounded-lg">
+        PREVENIR SST S.A.S. — Tu aliado estratégico en SST | +57 312 426 0898 | contacto@prevenirsst.co
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function showTab(id) {
+      document.querySelectorAll('.tab-section').forEach(el => el.classList.add('hidden'));
+      document.getElementById('tab-' + id).classList.remove('hidden');
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('tab-active');
+        btn.classList.add('bg-white/10', 'text-white');
+      });
+      const activeBtn = document.getElementById('btn-' + id);
+      activeBtn.classList.add('tab-active');
+      activeBtn.classList.remove('bg-white/10', 'text-white');
+    }
+
+    function calcSim() {
+      const c = parseInt(document.getElementById('inp-cont').value);
+      const t = parseInt(document.getElementById('inp-tar').value);
+      document.getElementById('lbl-cont').textContent = c;
+      document.getElementById('lbl-tar').textContent = t;
+      const horas = Math.round(c * 2.1 + t * 1.5);
+      const alertas = Math.max(2, Math.round(c * 0.28));
+      document.getElementById('kpi-horas').textContent = horas + ' h';
+      document.getElementById('kpi-alertas').textContent = alertas;
+      document.getElementById('sim-msg').textContent =
+        `Con ${c} contratistas activos y ${t} tareas críticas semanales, la automatización con IA libera ${horas} horas al mes y detecta ${alertas} vencimientos próximos antes de que ocurra un incumplimiento en planta.`;
+    }
+
+    const slidesData = [
+      {
+        title: "Lámina 1: PREVENIR® Seguridad y Salud en el Trabajo SST S.A.S.",
+        badge: "PORTADA OFICIAL",
+        body: `
+          <div class="space-y-4">
+            <h3 class="text-3xl font-black text-navy">Prevenimos riesgos, construimos bienestar</h3>
+            <p class="text-base text-slate-700">Modelo HTO (Hybrid Technical Operations) integrado con Inteligencia Artificial y Power BI para empresas industriales y logísticas.</p>
+            <div class="bg-sky-light p-4 rounded-xl border-l-4 border-gold text-sm space-y-1">
+              <p><strong>Estudiante:</strong> Fredy Leonardo Rodríguez Chaparro — Tecnología en Gestión de la SST (5.º Semestre)</p>
+              <p><strong>Asignatura:</strong> Electiva Disciplinaria I | <strong>Docente:</strong> Yesica Paola Girón Pérez</p>
+              <p><strong>Sede:</strong> Madrid, Cundinamarca — Sabana de Occidente y Bogotá D.C.</p>
+            </div>
+          </div>`
+      },
+      {
+        title: "Lámina 2: Problema, Oportunidad y Modelo Canvas con IA",
+        badge: "MODELO DE NEGOCIO",
+        body: `
+          <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div class="bg-sky-light p-4 rounded-xl">
+              <h4 class="font-extrabold text-navy mb-2">Problema y Clientes</h4>
+              <p>• Exceso de tiempo en papeleo manual y poca presencia en planta.</p>
+              <p>• Clientes: PyMEs de manufactura, logística y alimentos (ARL III, IV y V) en Sabana de Occidente y Bogotá.</p>
+            </div>
+            <div class="bg-sky-light p-4 rounded-xl">
+              <h4 class="font-extrabold text-navy mb-2">Propuesta de Valor e Ingresos</h4>
+              <p>• Seguridad operativa real + homologación digital de contratistas y tableros Power BI.</p>
+              <p>• Igualas SG-SST ($1,8M–$2,9M/mes), jornadas alto riesgo ($550k) y contratistas ($750k/mes).</p>
+            </div>
+          </div>`
+      },
+      {
+        title: "Lámina 3: Brochure de Servicios HTO",
+        badge: "PORTAFOLIO",
+        body: `
+          <div class="grid md:grid-cols-3 gap-4 text-sm">
+            <div class="border-2 border-gold rounded-xl p-4">
+              <h4 class="font-extrabold text-navy mb-1">1. Supervisión en Campo</h4>
+              <p>Alturas (Res. 4272/21), espacios confinados, medición de atmósferas y LOTO.</p>
+            </div>
+            <div class="border-2 border-gold rounded-xl p-4 bg-sky-light">
+              <h4 class="font-extrabold text-navy mb-1">2. IA + Power BI</h4>
+              <p>Validación automática de contratistas, alertas de vencimientos y dashboard en vivo.</p>
+            </div>
+            <div class="border-2 border-gold rounded-xl p-4">
+              <h4 class="font-extrabold text-navy mb-1">3. Pilotos y Cultura PHVA</h4>
+              <p>Entrenamiento práctico de brigadas y pilotos en frentes críticos junto a operarios.</p>
+            </div>
+          </div>`
+      },
+      {
+        title: "Lámina 4: Capacidades, Estrategia Digital y Conclusiones",
+        badge: "ESTRATEGIA",
+        body: `
+          <div class="space-y-3 text-sm">
+            <p>• <strong>Reto Cultural:</strong> Superar el "cumplir solo por papel" mediante pilotos visibles en planta con líderes y trabajadores.</p>
+            <p>• <strong>Marca Personal y Redes:</strong> LinkedIn B2B y WhatsApp Corporativo (3 publicaciones semanales con casos reales y demos Power BI).</p>
+            <p>• <strong>Conclusión:</strong> Combinar criterio técnico en terreno con IA y Power BI multiplica el impacto preventivo y la confianza del cliente.</p>
+          </div>`
+      },
+      {
+        title: "Lámina 5: Canales de Atención, Ubicación y Hub Digital",
+        badge: "CONTACTO DIRECTO",
+        body: `
+          <div class="grid md:grid-cols-2 gap-6 items-center text-sm">
+            <div class="space-y-2">
+              <p><strong>Línea de atención y WhatsApp:</strong> +57 312 426 0898</p>
+              <p><strong>Correo oficial:</strong> contacto@prevenirsst.co</p>
+              <p><strong>Dirección operativa:</strong> Madrid, Cundinamarca — Sabana de Occidente y Bogotá D.C.</p>
+              <p><strong>Plataforma Web:</strong> www.prevenirsst.co</p>
+            </div>
+            <div class="bg-sky-light border-2 border-gold rounded-xl p-4 text-center">
+              <p class="font-extrabold text-navy mb-2">Acceso al Hub Digital PREVENIR®</p>
+              <p class="text-xs text-slate-600">Incluye presentación ejecutiva, brochure HTO, ficha técnica y simulador interactivo.</p>
+            </div>
+          </div>`
+      }
+    ];
+
+    let curSlide = 0;
+    function renderSlide() {
+      const s = slidesData[curSlide];
+      document.getElementById('slide-counter').textContent = (curSlide + 1) + ' / ' + slidesData.length;
+      document.getElementById('slide-stage').innerHTML = `
+        <div class="bg-navy text-white px-6 py-4 flex items-center justify-between border-b-4 border-gold">
+          <h3 class="font-black text-lg">${s.title}</h3>
+          <span class="bg-gold text-navy text-xs font-black px-3 py-1 rounded">${s.badge}</span>
+        </div>
+        <div class="p-8 flex-1 flex items-center">${s.body}</div>
+        <div class="bg-sky-light px-6 py-3 text-xs font-bold text-navy flex justify-between">
+          <span>PREVENIR® Seguridad y Salud en el Trabajo SST S.A.S.</span>
+          <span>Tu aliado estratégico en SST</span>
+        </div>`;
+    }
+    function nextSlide() { curSlide = (curSlide + 1) % slidesData.length; renderSlide(); }
+    function prevSlide() { curSlide = (curSlide - 1 + slidesData.length) % slidesData.length; renderSlide(); }
+    renderSlide();
+  </script>
+</body>
+</html>
